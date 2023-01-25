@@ -7,7 +7,7 @@
   - [Índice](#índice)
   - [1. Descripción ](#1-descripción)
   - [2. Diseño Funcional](#2-diseño-funcional)
-  - [2.1. Operación consulta por fechas, producto y marca](#2-1-operacin-entrega-resultados-cambio-clave-wifi-yo-ssid)
+  - [2.1. Operación consulta por fechas, producto y marca](#2-1-operacin-consulta-por-fechas-producto-y-marca)
     - [2.1.1. Descripción](#2-1-1-descripción)
     - [2.1.2. Diagrama de secuencia](#2-1-2-diagrama-de-secuencia)
     - [2.1.3. Características](#2-1-3-características)
