@@ -8,12 +8,12 @@
   - [1. Descripción ](#1-descripción)
   - [2. Diseño Funcional](#2-diseño-funcional)
   - [2.1. Operación consulta por fechas, producto y marca](#2-1-operacin-consulta-por-fechas-producto-y-marca)
-    - [2.1.1. Descripción](#2-1-1-descripción)
-    - [2.1.2. Diagrama de secuencia](#2-1-2-diagrama-de-secuencia)
-    - [2.1.3. Características](#2-1-3-características)
-    - [2.1.4. Estructura del mensaje](#2-1-4-estructura-del-mensaje)
-    - [2.1.5. Ejemplos Mensajes](#2-1-5-ejemplos-mensajes)
-  - [3. Modelo entidad relación](#3-modelo-entidad-relacin)
+    - [2.1.1. Descripción](#211-descripción)
+    - [2.1.2. Diagrama de secuencia](#212-diagrama-de-secuencia)
+    - [2.1.3. Características](#213-características)
+    - [2.1.4. Estructura del mensaje](#214-estructura-del-mensaje)
+    - [2.1.5. Ejemplos Mensajes](#215-ejemplos-mensajes)
+  - [3. Modelo entidad relación](#3-modelo-entidad-relación)
   - [4. Mapeo de errores](#4-mapeo-de-errores)
 
 
@@ -115,7 +115,7 @@ Response body
 ---
 ### 3. Modelo entidad relación
 
-![Diagrama](https://github.com/dpanqueva/commerce-test-dev/blob/master/documentacion/wiki/arquitectura/diagrama-secuencial.png)
+![Diagrama](https://github.com/dpanqueva/commerce-test-dev/blob/master/documentacion/wiki/arquitectura/modelo.png)
 
 ### 4. Mapeo de Errores
 Response body
